@@ -1,0 +1,76 @@
+/* Styles for the Body*/
+body { 
+	background-color: #FCEBB6; /* Set background color */
+	background-image: url(../image/fadedroad50.jpg); /*Set background image */
+	background-reapeat: no-reapeat; /* Prevent background image from reapeating */
+	background-size: cover; /* Cover the entire elelment wiht the background image */
+	background-attachment: fixed; /* Fix the background position */
+	color: #221811; /* set text color */
+	font-family: Tahoma, Arial, sans-serif; /* Define font family */
+}
+/* Styles for the Wrapper */
+#wrapper { 
+	background-color: #FEFAEB; /* Set background color */
+	margin-left: auto; /* Center the elelment horizontally */
+	margin-right: auto; /* Center the element horizontally */
+	width: 80%; /* Set width to 80% of the parent container */
+	min-width: 900px; /* Set minimum width */
+	max-width: 1280px; /* Set maximum width */
+	box-shadow: 3px 3px 3px #676767; /* Add box Shadow */
+}
+/* Styles for the Header */
+header { background-color: #D2B48C; /* set background color */
+		 color: #8C3826; /* set text color */
+		 text-align: center; 
+		 padding-top: 5px; /* Add top padding */
+		 padding-bottom: 5px; /* Add bottom padding */
+}
+/* Styles for Headings */
+h1 { 
+	font-size: 3em; /* Set font size for h1 */
+}
+h2 { 
+	color: #8c3826; /* Set text color for h2 */
+}
+h3, dt {
+	color: #8c3826; /* Set text color for h3 and dt */
+}
+h4 {
+	background-color: #D2B48C; /* Set background color for h4 */
+	font-size:  1.2em; /* Set font size for h4 */
+	padding-left: .5em; /* Add left padding */
+	padding-bottom: .25em; /* Add bottom padding */
+}
+/* Styles for Navigation */
+nav {
+	text-decoration: none; /* Remove underline from links */
+}
+/* Styles for Main Content */
+main { 
+	display: block; /* Display as block elelment */
+	padding-left: 2em; /* Add left padding */
+	padding-right: 2em; /* Add right padding */
+	padding-bottom: 2em; /* Add bottom padding */
+}
+/* Styles for Details */
+.details {
+	padding-left: 20%; /* Add left padding */
+	padding-right: 20%; /* Add right padding */
+}
+/* Styles for Home Hero */
+#homehero {
+	height: 300px; /* Set height */
+	background-image: url(../image/hero.jpg); /* Set background-image */
+	background-repeat: no-repeat; /* Prevent background image from reapeating */
+	background-size: cover; /* Cover the entire element with the background image */
+}
+/* Styles for the Footer */
+footer {
+	background-color: #D2B48C; /* Set background color */
+	font-size: italic; /* Set font style to italic */
+	text-align: center; /* Align text to the center */
+	padding-bottom: 1em; /* Add bottom padding */
+	border-top: 2px solid #8C3826; /* Add top border */
+}
+
+
